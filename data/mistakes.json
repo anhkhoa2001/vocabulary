@@ -1,0 +1,17 @@
+{
+  "book": "Oracle Essentials, 4th Edition",
+  "about": "David's translation mistakes, turned into exercises. A mistake is mastered after 2 correct exercise answers.",
+  "fields": {
+    "id": "m001, m002, ...",
+    "source": "book section + passage + sentence",
+    "sentence": "original English sentence",
+    "yours": "David's translation (the wrong part)",
+    "correct": "correct translation",
+    "rule": "short rule to remember (Vietnamese)",
+    "type": "grammar | vocab | missed-meaning",
+    "added": "YYYY-MM-DD",
+    "correct_count": "times answered correctly in exercises (0-2)",
+    "mastered": "true when correct_count reaches 2"
+  },
+  "mistakes": []
+}
