@@ -37,6 +37,18 @@
       "added": "2026-12-03",
       "correct_count": 0,
       "mastered": false
+    },
+    {
+      "id": "m003",
+      "source": "Ch.1 The Evolution of the Relational Database, passage 5, sentence 2 (part 1)",
+      "sentence": "In a master-detail relationship between tables, there can be one or many detail rows for each individual master row,",
+      "yours": "có thể có 1 hoặc nhiều hàng cho mỗi hàng chính (bỏ 'individual')",
+      "correct": "mỗi hàng chính riêng lẻ có thể tương ứng với một hoặc nhiều hàng chi tiết",
+      "rule": "'individual' = riêng lẻ, từng cái; nhấn mạnh 'từng hàng chính một'.",
+      "type": "missed-meaning",
+      "added": "2026-12-03",
+      "correct_count": 0,
+      "mastered": false
     }
   ]
 }
