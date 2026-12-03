@@ -13,5 +13,30 @@
     "correct_count": "times answered correctly in exercises (0-2)",
     "mastered": "true when correct_count reaches 2"
   },
-  "mistakes": []
+  "mistakes": [
+    {
+      "id": "m001",
+      "source": "Ch.1 The Evolution of the Relational Database, passage 5, sentence 1",
+      "sentence": "Relational programming is nonprocedural and operates on a set of rows at a time.",
+      "yours": "Lập trình liên kết",
+      "correct": "Lập trình quan hệ",
+      "rule": "relational (database/model) = quan hệ, KHÔNG phải 'liên kết'. 'liên kết' = link/join/associate.",
+      "type": "vocab",
+      "added": "2026-12-03",
+      "correct_count": 0,
+      "mastered": false
+    },
+    {
+      "id": "m002",
+      "source": "Ch.1 The Evolution of the Relational Database, passage 5, sentence 1",
+      "sentence": "Relational programming is nonprocedural and operates on a set of rows at a time.",
+      "yours": "thao tác trên nhiều hàng tại một thời điểm",
+      "correct": "thao tác trên một tập hợp các hàng mỗi lần",
+      "rule": "'a set of' = một tập hợp (xử lý theo tập, ý chính của câu); 'at a time' = mỗi lần/cùng lúc, tránh dịch máy móc 'tại một thời điểm'.",
+      "type": "missed-meaning",
+      "added": "2026-12-03",
+      "correct_count": 0,
+      "mastered": false
+    }
+  ]
 }
